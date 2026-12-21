@@ -35,7 +35,7 @@ Continuar creciendo como desarrollador web, participar en proyectos tecnológico
 
 📫 Contacto
 
-GitHub: @jorvic98
+GitHub: https://jorvic98.github.io/
 
 LinkedIn: Mi perfil profesional 
 
