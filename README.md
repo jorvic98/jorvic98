@@ -39,7 +39,7 @@ GitHub: https://github.com/jorvic98
 
 Portafolio: http://127.0.0.1:5500/docs/index.html
 
-LinkedIn: Mi perfil profesional 
+LinkedIn: www.linkedin.com/in/jorge-vicente-apolo-guachizaca-267aab274 
 
 
 ### Vias de contacto
