@@ -37,7 +37,7 @@ Continuar creciendo como desarrollador web, participar en proyectos tecnológico
 
 GitHub: https://github.com/jorvic98
 
-Portafolio: http://127.0.0.1:5500/docs/index.html
+Portafolio: https://jorvic98.github.io/
 
 LinkedIn: www.linkedin.com/in/jorge-vicente-apolo-guachizaca-267aab274 
 
